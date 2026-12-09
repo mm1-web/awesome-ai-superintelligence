@@ -1,36 +1,53 @@
-# Awesome Superintelligence & AI Safety Resources 🤖🧠
+# Awesome Superintelligence & AI Safety Resources
 
-A curated field guide and index of foundational concepts, research papers, and policy updates surrounding Artificial General Intelligence (AGI) and Artificial Superintelligence (ASI).
+A curated index of books, foundational papers, research organizations, governance resources, and plain-language explainers on Artificial General Intelligence (AGI) and Artificial Superintelligence (ASI).
 
-Maintained and hosted at [what-is.si](https://what-is.si).
+Companion field notes and glossaries are maintained at [what-is.si](https://what-is.si).
 
----
+## Contents
 
-## 📌 Core Concepts & Field Guides
+- [Foundational Books](#foundational-books)
+- [Key Papers & Essays](#key-papers--essays)
+- [Research Labs & Safety Organizations](#research-labs--safety-organizations)
+- [Policy & Governance](#policy--governance)
+- [Plain-Language Explainers & Glossaries](#plain-language-explainers--glossaries)
+- [Contributing](#contributing)
 
-* **[What is Superintelligence (SI)?](https://what-is.si/)** – A plain-English breakdown of hypothetical machine intelligence far exceeding human capabilities.
-* **[AI vs. AGI vs. Superintelligence](https://what-is.si/#section-2)** – Clear distinction between specialized AI, human-level capability, and ASI.
-* **[Searchable AI Safety & AGI Glossary](https://what-is.si/glossary/)** – Concise definitions for over 70+ technical terms (Alignment, Mesa-optimizers, Instrumental Convergence, etc.).
+## Foundational Books
 
----
+- [Superintelligence: Paths, Dangers, Strategies](https://global.oup.com/academic/product/superintelligence-9780199678112) – Nick Bostrom's foundational work on intelligence explosions, instrumental goals, and control problems.
+- [Human Compatible: Artificial Intelligence and the Problem of Control](https://people.eecs.berkeley.edu/~russell/hc.html) – Stuart Russell's argument for value alignment and uncertainty around human preferences.
+- [The Alignment Problem](https://www.brianchristian.com/the-alignment-problem) – Brian Christian's overview of how machine learning systems reflect training data, incentives, and human values.
 
-## 📚 Deep-Dive Articles
+## Key Papers & Essays
 
-* **[The Capability vs. Control Problem](https://what-is.si/articles/capability-vs-control)** – Why building raw cognitive capability is fundamentally easier than steering it safely.
-* **[The Orthogonality Thesis](https://what-is.si/articles/orthogonality-thesis)** – Explaining why high intelligence does not imply human-like morality or intentions.
-* **[Inner vs. Outer Alignment](https://what-is.si/articles/inner-vs-outer-alignment)** – Specifying what we want vs. what the machine actually learns during training.
-* **[Instrumental Convergence](https://what-is.si/articles/instrumental-convergence)** – Why distinct AI architectures naturally converge on sub-goals like resource acquisition and self-preservation.
+- [Concrete Problems in AI Safety](https://arxiv.org/abs/1606.06565) – Classic overview of practical safety challenges such as reward hacking, scalable oversight, and safe exploration.
+- [Risks from Learned Optimization in Advanced Machine Learning Models](https://arxiv.org/abs/1906.01820) – Detailed look at mesa-optimization and inner alignment risks.
+- [Situational Awareness: The Decade Ahead](https://situational-awareness.ai/) – Leopold Aschenbrenner's essay series on scaling, compute trajectories, and national security implications.
 
----
+## Research Labs & Safety Organizations
 
-## 📰 Policy & Government Updates
+- [METR (Model Evaluation & Threat Research)](https://metr.org/) – Independent research and evaluations focused on dangerous capabilities in frontier AI models.
+- [Anthropic Alignment Science](https://www.anthropic.com/research) – Research on interpretability, scalable oversight, and alignment techniques.
+- [Google DeepMind Responsibility & Safety](https://deepmind.google/discover/blog/) – Publications on frontier safety frameworks, evaluations, and alignment.
+- [MIRI (Machine Intelligence Research Institute)](https://intelligence.org/) – Long-running research organization focused on mathematical and conceptual foundations of alignment.
 
-* **[DOJ Launches Super Intelligence Task Force](https://what-is.si/articles/news-doj-super-intelligence-task-force)** – U.S. Department of Justice oversight initiatives.
-* **[U.S. Executive Policy on Super Intelligence](https://what-is.si/articles/news-trump-full-support-super-intelligence)** – Recent executive statements regarding federal SI framing.
+## Policy & Governance
 
----
+- [OECD.AI Policy Observatory](https://oecd.ai/) – International policy tracking, data, and governance frameworks around AI.
+- [AI Safety Institutes Network / International AI Safety Report](https://internationalaisafetyreport.org/) – Cross-border technical reporting on capabilities, risks, and mitigations.
 
-## 🌐 Project Info
+## Plain-Language Explainers & Glossaries
 
-* **Website:** [https://what-is.si](https://what-is.si)
-* **Editorial Approach:** Educational, citation-focused, non-speculative field guide to AI Safety and Governance.
+Accessible overviews and concept breakdowns hosted on [what-is.si](https://what-is.si):
+
+- [What is Superintelligence (SI)?](https://what-is.si/) – High-level overview of superintelligence and core concepts.
+- [AI Safety & AGI Glossary](https://what-is.si/glossary/) – Searchable reference for terms like alignment, mesa-optimizers, and instrumental convergence.
+- [The Capability vs. Control Problem](https://what-is.si/articles/capability-vs-control) – Why raw capability often outpaces reliable control.
+- [The Orthogonality Thesis](https://what-is.si/articles/orthogonality-thesis) – Why intelligence level and final goals are distinct dimensions.
+- [Inner vs. Outer Alignment](https://what-is.si/articles/inner-vs-outer-alignment) – Difference between training objectives and learned internal goals.
+- [Instrumental Convergence](https://what-is.si/articles/instrumental-convergence) – Why convergent sub-goals appear across different objectives.
+
+## Contributing
+
+Suggestions, corrections, and additional high-signal resources are welcome via pull request or issue.
